@@ -1,6 +1,4 @@
 # 100 Days of Machine Learning
-
-![Scope](https://img.shields.io/badge/Active_Scope-Days_15%E2%80%9353-blue)
 ![Notebooks](https://img.shields.io/badge/Notebooks-53-orange)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.3%2B-F7931E?logo=scikitlearn&logoColor=white)
