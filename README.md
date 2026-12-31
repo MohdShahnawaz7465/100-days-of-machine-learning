@@ -7,7 +7,7 @@
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.3%2B-F7931E?logo=scikitlearn&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebooks-F37626?logo=jupyter&logoColor=white)
 
-Hands-on Machine Learning practice repository covering **Days 15–53**: data ingestion, exploratory data analysis, feature engineering, missing-data imputation, outlier handling, PCA from scratch, linear/polynomial regression, and gradient descent (with 2D/3D visualizations and `sklearn` sanity-check assertions).
+Hands-on Machine Learning practice repository covering **Days 1–53**: data ingestion, exploratory data analysis, feature engineering, missing-data imputation, outlier handling, PCA from scratch, linear/polynomial regression, and gradient descent (with 2D/3D visualizations and `sklearn` sanity-check assertions).
 
 Every active day folder includes a concise `README.md` brief summarizing **what is actually inside its notebooks and datasets**, plus interview-ready talking points and honest notes on any quirks or dataset mismatches.
 
@@ -32,7 +32,7 @@ All core curriculum structure, lecture problems, and classic sample datasets fol
 | Exploratory Data Analysis (EDA) | 19–22 | ✅ Completed | 4 | 4 |
 | Feature Engineering & Preprocessing | 24–34 *(Day 23 theory)* | ✅ Completed | 11 | 15 |
 | Handling Missing Data | 35–40 | ✅ Completed | 6 | 10 |
-| Outliers & Feature Construction | 42–45 *(Day 41 skipped)* | ✅ Completed | 4 | 4 |
+| Outliers & Feature Construction | 42–45 *(Day 41 theory)* | ✅ Completed | 4 | 4 |
 | Dimensionality Reduction (PCA) | 47 *(Day 46 skipped)* | ✅ Completed | 1 | 1 |
 | Linear Regression & Gradient Descent | 48–53 | ✅ Completed | 6 | 15 |
 | **Active Total** | **Days 15–53** | **36 / 36 active folders** | **36** | **53** |
