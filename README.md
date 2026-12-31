@@ -33,9 +33,9 @@ All core curriculum structure, lecture problems, and classic sample datasets fol
 | Feature Engineering & Preprocessing | 24–34 *(Day 23 theory)* | ✅ Completed | 11 | 15 |
 | Handling Missing Data | 35–40 | ✅ Completed | 6 | 10 |
 | Outliers & Feature Construction | 42–45 *(Day 41 theory)* | ✅ Completed | 4 | 4 |
-| Dimensionality Reduction (PCA) | 47 *(Day 46 skipped)* | ✅ Completed | 1 | 1 |
+| Dimensionality Reduction (PCA) | 47 *(Day 46 theory)* | ✅ Completed | 1 | 1 |
 | Linear Regression & Gradient Descent | 48–53 | ✅ Completed | 6 | 15 |
-| **Active Total** | **Days 15–53** | **36 / 36 active folders** | **36** | **53** |
+| **Active Total** | **Days 1–53** | **36 / 36 active folders** | **36** | **53** |
 
 > **Tracking notes:**
 > - **Day 23** was a theory lecture completed manually (preserved from the original `day24-standardization` note; no code folder).
