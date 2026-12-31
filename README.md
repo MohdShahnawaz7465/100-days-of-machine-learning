@@ -25,7 +25,7 @@ All core curriculum structure, lecture problems, and classic sample datasets fol
 
 | Phase | Days | Status | Folders | Notebooks |
 | --- | --- | --- | ---: | ---: |
-| Data Acquisition & Formats | 15–18 | ✅ Completed | 4 | 4 |
+| Data Acquisition & Formats | 15–18 *(1 to 14 theory) | ✅ Completed | 4 | 4 |
 | Exploratory Data Analysis (EDA) | 19–22 | ✅ Completed | 4 | 4 |
 | Feature Engineering & Preprocessing | 24–34 *(Day 23 theory)* | ✅ Completed | 11 | 15 |
 | Handling Missing Data | 35–40 | ✅ Completed | 6 | 10 |
@@ -35,8 +35,9 @@ All core curriculum structure, lecture problems, and classic sample datasets fol
 | **Active Total** | **Days 1–53** | **36 / 36 active folders** | **36** | **53** |
 
 > **Tracking notes:**
+> **Day 1-14** was a theory lecture completed manually
 > - **Day 23** was a theory lecture completed manually (preserved from the original `day24-standardization` note; no code folder).
-> - **Days 41 & 46** do not have code folders in this repository.
+> - **Days 41 & 46** was a theory lecture completed manually.
 > - **Days 55–58** (`day55-regularized-linear-models`, `day56-lasso-regression`, `day57-elasticnet-regression`, `day58-logistic-regression`) are currently empty placeholder folders with no notebooks yet and are **not** counted as completed above (left untouched until cleaned up or populated).
 
 ---
